@@ -4,7 +4,7 @@ All notable changes to the Kofun VS Code extension.
 
 ## Unreleased
 
-## 0.4.2-alpha.1 - 2026-12-26
+## 0.4.2 - 2026-12-26
 
 ### Fixed
 
